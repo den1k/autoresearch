@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "autoresearch",
+  "description": "Autonomous experiment loop that iteratively improves code by modifying, evaluating, and committing improvements or reverting failures",
+  "owner": {
+    "name": "Dennis Heihoff"
+  },
+  "plugins": [
+    {
+      "name": "autoresearch",
+      "description": "Autonomous experiment loop inspired by Karpathy's autoresearch. Works with any language/stack.",
+      "source": "./plugins/autoresearch",
+      "category": "development"
+    }
+  ]
+}
