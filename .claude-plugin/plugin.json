@@ -1,0 +1,7 @@
+{
+  "name": "autoresearch",
+  "description": "Autonomous experiment loop that iteratively improves code by modifying, evaluating, and committing improvements or reverting failures. Inspired by Karpathy's autoresearch.",
+  "author": {
+    "name": "Dennis Heihoff"
+  }
+}
